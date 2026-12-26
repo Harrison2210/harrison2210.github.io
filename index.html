@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Xintong Jiang (蒋昕桐), an undergraduate at Qilu University of Technology studying embodied AI, machine learning, and robotics.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Xintong Jiang · v4 | 蒋昕桐 · Academic Homepage</title>
+  <link rel="icon" href="assets/favicon.svg?v=4" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="script.js?v=4" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-name" href="#home" aria-label="Xintong Jiang homepage">Xintong Jiang</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#news">News</a>
+        <a href="#hobbies">Hobbies</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="name">
+      <div class="container hero-grid">
+        <div class="identity">
+          <p class="eyebrow">Personal Academic Homepage</p>
+          <h1 id="name">
+            <span class="english-name">Xintong <span>Jiang</span></span>
+            <span class="chinese-name" lang="zh-Hans">蒋昕桐</span>
+          </h1>
+          <p class="hero-role">Undergraduate Student in Computer Science and Technology</p>
+          <p class="hero-affiliation">Qilu University of Technology</p>
+        </div>
+        <div class="hero-portrait-wrap">
+          <img class="hero-portrait" src="assets/profile.webp?v=4" width="1280" height="1280" alt="Portrait of Xintong Jiang">
+          <div class="profile-links">
+            <span aria-hidden="true">|</span>
+            <a href="https://github.com/Harrison2210">GitHub</a>
+            <span aria-hidden="true">|</span>
+            <a href="mailto:harrison080122@outlook.com">Email</a>
+            <span aria-hidden="true">|</span>
+          </div>
+        </div>
+        <div class="hero-intro">
+          <p>I am an undergraduate student majoring in Computer Science and Technology at Qilu University of Technology. I’m from Nanjing, Jiangsu Province, where I attended Nanjing No. 1 High School. My research interests primarily lie in <strong>Embodied AI, large-scale machine learning, and the intersection of Large Language Models and Robotics.</strong></p>
+          <p>I am particularly interested in how intelligent agents learn from experience, understand their environments, and translate knowledge into actions in the physical world. Currently, I am building my research foundations through studying imitation learning, diffusion models, and robotic manipulation, as well as exploring and reproducing open-source research projects.</p>
+          <p>In the long term, I aspire to develop intelligent systems that can perceive, reason, learn, and act autonomously in complex real-world environments.</p>
+          <p class="email-line">Email: <a href="mailto:harrison080122@outlook.com">harrison080122@outlook.com</a></p>
+          <div class="hero-links">
+            <a href="#research">Research interests <span aria-hidden="true">→</span></a>
+            <a href="#projects">Selected projects <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="content-section" id="research" aria-labelledby="research-title">
+        <div class="section-heading">
+          <p class="eyebrow">01 / Interests</p>
+          <h2 id="research-title">Research Interests</h2>
+        </div>
+        <div class="interest-list">
+          <article>
+            <h3>Embodied AI</h3>
+            <p>How can an agent learn what it can do with an unfamiliar object by interacting with it?</p>
+          </article>
+          <article>
+            <h3>Language Interaction and Semantic Understanding</h3>
+            <p>When someone says “move that one closer,” how can a robot use the conversation and the scene to identify the object and its destination?</p>
+          </article>
+          <article>
+            <h3>Robot Learning</h3>
+            <p>How can a robot adapt a skill learned from demonstrations when the objects or their positions change?</p>
+          </article>
+          <article>
+            <h3>Multimodal Intelligence</h3>
+            <p>How can an agent combine what it sees, hears, and feels to decide what to do next?</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">02 / Work</p>
+          <h2 id="projects-title">Projects</h2>
+        </div>
+        <div class="projects">
+          <article class="project-card">
+            <div class="project-meta"><span>Paper reproduction</span><span>In progress</span></div>
+            <h3>Exploring Embodied Intelligence</h3>
+            <p>I’m working on reproducing experiments from two papers to understand how a model that learns to remove noise can also learn to control a robot.</p>
+            <ul class="papers">
+              <li><a href="https://arxiv.org/abs/2303.04137">Diffusion Policy</a> <span aria-hidden="true">·</span> I’m studying how a robot predicts a sequence of actions from observations, executes the first few, and then replans.</li>
+              <li><a href="https://arxiv.org/abs/2006.11239">Denoising Diffusion Probabilistic Models (DDPM)</a> <span aria-hidden="true">·</span> I’m using Python to visualize how noise changes a trajectory over time and studying how a model learns to reverse that process.</li>
+            </ul>
+          </article>
+          <article class="project-card">
+            <div class="project-meta"><span>Programming</span><span>Independent study</span></div>
+            <h3>Programming Foundations</h3>
+            <p>Through self-study with Harvard’s CS50 and UC Berkeley’s CS61A, I’ve become familiar with C, Python, HTML, CSS, and JavaScript. I’ve practiced managing memory in C, writing higher-order functions in Python, and using HTML, CSS, and JavaScript to build this homepage.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="news" aria-labelledby="news-title">
+        <div class="section-heading">
+          <p class="eyebrow">03 / Updates</p>
+          <h2 id="news-title">News</h2>
+        </div>
+        <div class="news-entry">
+          <time datetime="2026-12">Dec 2026</time>
+          <p>I started exploring <a href="#projects">diffusion models for robot learning</a> by plotting how a simple trajectory changes as I add noise.</p>
+        </div>
+      </section>
+
+      <section class="content-section" id="hobbies" aria-labelledby="hobbies-title">
+        <div class="section-heading">
+          <p class="eyebrow">04 / Outside of Class</p>
+          <h2 id="hobbies-title">My Hobbies</h2>
+        </div>
+        <div class="hobby-list">
+          <article class="music">
+            <h3>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 15v-3a9 9 0 0 1 18 0v3"/><rect x="3" y="12" width="5" height="9" rx="2"/><rect x="16" y="12" width="5" height="9" rx="2"/></svg>
+              Music
+            </h3>
+            <p>I keep coming back to the bright synths of electropop, the slow builds of post-rock, and the guitar hooks of pop rock. These are three of my favorites.</p>
+            <div class="artists">
+              <figure>
+                <img src="assets/frost-children.jpg?v=4" width="1024" height="576" loading="lazy" alt="The two members of Frost Children sitting together">
+                <figcaption><strong>Frost Children</strong><span>Electropop</span></figcaption>
+              </figure>
+              <figure>
+                <img src="assets/wang-wen.jpg?v=4" width="1024" height="768" loading="lazy" alt="Wang Wen standing together by the waterfront">
+                <figcaption><strong>Wang Wen <span lang="zh-Hans">惘闻</span></strong><span>Post-rock</span></figcaption>
+              </figure>
+              <figure>
+                <img class="vaundy" src="assets/vaundy.jpg?v=4" width="1000" height="1000" loading="lazy" alt="Vaundy in a red jacket against a yellow background">
+                <figcaption><strong>Vaundy</strong><span>Pop rock</span></figcaption>
+              </figure>
+            </div>
+            <p class="more-music">I also listen to Liang Bo (<span lang="zh-Hans">梁博</span>), ANPU (<span lang="zh-Hant">安溥</span>), milet, <span lang="ja">ヨルシカ</span>, and <span lang="ja">ずっと真夜中でいいのに。</span></p>
+          </article>
+          <div class="stories">
+            <article>
+              <h3>
+                <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 13v7m5-16v16m5-7v7"/><path d="M7 5v8m10-8v8" stroke-width="3.5" stroke-linecap="butt"/></svg>
+                Piano
+              </h3>
+              <img src="assets/violet-evergarden.jpg?v=4" width="1200" height="675" loading="lazy" alt="Violet Evergarden at a table with her typewriter in the sunlight">
+              <p>What moves me most about <em>Violet Evergarden</em> is the way Violet finds words for other people’s feelings while she’s still learning to name her own. I keep thinking about the mother who writes birthday letters for her daughter to open long after she’s gone.</p>
+              <p>I’m learning the piano, and one of my goals is to play Animenz’s arrangement of “Sincerely,” the opening theme.</p>
+            </article>
+            <article>
+              <h3>
+                <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="15" rx="2"/><path d="m8 2 4 4 4-4M10 10l5 3.5-5 3.5z"/></svg>
+                Anime
+              </h3>
+              <img src="assets/orb.jpg?v=4" width="1529" height="860" loading="lazy" alt="Rafał looking up at the stars in Orb: On the Movements of the Earth">
+              <p>What stayed with me after watching <em>Orb: On the Movements of the Earth</em> was how one person’s unfinished work could become another person’s starting point.</p>
+              <p>It takes courage to keep asking questions when you may never live to see the answers. That’s something I want to remember as I learn to do research.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year">2026</span> Xintong Jiang · v4</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
